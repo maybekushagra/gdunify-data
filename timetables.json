@@ -1,0 +1,1922 @@
+{
+  "meta": {
+    "updatedAt": "2026-12-25T17:43:52.481118+00:00"
+  },
+  "timetables": {
+    "SOES_1ST-YEAR-BTECH-CSE-A1": {
+      "term": "Monsoon 2026",
+      "slots": [
+        {
+          "day": "Monday",
+          "startTime": "09:10",
+          "endTime": "10:50",
+          "subjectCode": "COM1531",
+          "subjectName": "Contemporary English",
+          "faculty": "Maggie Ms. Maggie",
+          "room": "B012B",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Monday",
+          "startTime": "11:40",
+          "endTime": "14:10",
+          "subjectCode": "MEC1509",
+          "subjectName": "Engineering Graphics",
+          "faculty": "Dr. Dipesh Popli",
+          "room": "B110",
+          "sessionType": "lab",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "09:10",
+          "endTime": "10:00",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Dr. Rahul",
+          "room": "B210",
+          "sessionType": "lecture",
+          "group": "Group 1"
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "10:50",
+          "endTime": "14:10",
+          "subjectCode": "MEC1509",
+          "subjectName": "Engineering Graphics",
+          "faculty": "Dr. Rajkumar",
+          "room": "C416",
+          "sessionType": "lab",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "11:40",
+          "endTime": "13:20",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Dr. Rahul",
+          "room": "B211",
+          "sessionType": "lecture",
+          "group": "Group 2"
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "09:10",
+          "endTime": "10:00",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Dr. Rahul",
+          "room": "B013",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "10:50",
+          "endTime": "11:40",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving Through Programming",
+          "faculty": "Ms. Preeti Gupta",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "11:40",
+          "endTime": "13:20",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Dr. Rahul",
+          "room": "B013",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "13:20",
+          "endTime": "14:10",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "Dr. Ritu Malik",
+          "room": "B013",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "14:10",
+          "endTime": "15:50",
+          "subjectCode": "CSE1010/CSE1010L",
+          "subjectName": "Problem Solving Through Programming/ Problem Solving Through Programming Lab",
+          "faculty": "Ms. Preeti Gupta",
+          "room": "B007",
+          "sessionType": "lab",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "09:10",
+          "endTime": "10:00",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving Through Programming",
+          "faculty": "Ms. Preeti Gupta",
+          "room": "B013",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "10:50",
+          "endTime": "11:40",
+          "subjectCode": "COM1531",
+          "subjectName": "Contemporary English",
+          "faculty": "Maggie Ms. Maggie",
+          "room": "B013",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "11:40",
+          "endTime": "13:20",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Dr. Rahul",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "13:20",
+          "endTime": "14:10",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "Dr. Ritu Malik",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "14:10",
+          "endTime": "15:50",
+          "subjectCode": "VAC001",
+          "subjectName": "Design Thinking",
+          "faculty": "Dr. Neeru Singla",
+          "room": "B121",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "15:50",
+          "endTime": "16:30",
+          "subjectCode": "VAC",
+          "subjectName": "VAC",
+          "faculty": null,
+          "room": null,
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "09:10",
+          "endTime": "10:00",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving Through Programming",
+          "faculty": "Ms. Preeti Gupta",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "10:50",
+          "endTime": "12:30",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "Dr. Ritu Malik",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "14:10",
+          "endTime": "15:50",
+          "subjectCode": "VAC001",
+          "subjectName": "Design Thinking",
+          "faculty": "Dr. Neeru Singla",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        }
+      ]
+    },
+    "SOES_1ST-YEAR-BTECH-CSE-A2": {
+      "term": "Monsoon 2026",
+      "slots": [
+        {
+          "day": "Monday",
+          "startTime": "10:50",
+          "endTime": "13:20",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming/ Problem Solving through Programming",
+          "faculty": null,
+          "room": null,
+          "sessionType": "lab",
+          "group": null
+        },
+        {
+          "day": "Monday",
+          "startTime": "15:00",
+          "endTime": "16:30",
+          "subjectCode": "VAC001",
+          "subjectName": "Design Thinking",
+          "faculty": "Dr Neeru Singla",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "09:10",
+          "endTime": "10:00",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "Dr. Ritu Malik",
+          "room": "B114",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "10:00",
+          "endTime": "10:50",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Ms. Jagriti Gaba",
+          "room": "B208",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "12:30",
+          "endTime": "13:20",
+          "subjectCode": "COM1531",
+          "subjectName": "Contemporary English",
+          "faculty": "Dr Aadya Prasad",
+          "room": "B118",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "13:20",
+          "endTime": "14:10",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Ms. Jagriti Gaba",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "10:00",
+          "endTime": "10:50",
+          "subjectCode": "COM1531",
+          "subjectName": "Contemporary English",
+          "faculty": "Dr Aadya Prasad",
+          "room": "B118",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "10:50",
+          "endTime": "12:30",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming/ Problem Solving through Programming",
+          "faculty": "Ms. Preeti Gupta",
+          "room": "B113",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "13:20",
+          "endTime": "15:50",
+          "subjectCode": "MEC1509",
+          "subjectName": "Engineering Graphics",
+          "faculty": "Dr. Rajkumar",
+          "room": "C416",
+          "sessionType": "lab",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "15:00",
+          "endTime": "15:50",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "Dr. Ritu Malik",
+          "room": "B114",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "16:00",
+          "endTime": "16:30",
+          "subjectCode": "VAC001",
+          "subjectName": "Design Thinking",
+          "faculty": "Dr Neeru Singla",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "09:10",
+          "endTime": "10:50",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming/ Problem Solving through Programming",
+          "faculty": "Ms. Preeti Gupta",
+          "room": "B013",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "11:40",
+          "endTime": "12:30",
+          "subjectCode": "MEC1509",
+          "subjectName": "Engineering Graphics",
+          "faculty": "Dr. Rajkumar",
+          "room": "C416",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "14:10",
+          "endTime": "15:50",
+          "subjectCode": "VAC",
+          "subjectName": "VAC",
+          "faculty": null,
+          "room": null,
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "09:10",
+          "endTime": "10:00",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming/ Problem Solving through Programming",
+          "faculty": "Ms. Preeti Gupta",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "13:20",
+          "endTime": "14:10",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Ms. Jagriti Gaba",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "15:00",
+          "endTime": "15:50",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "Dr. Ritu Malik",
+          "room": "B114",
+          "sessionType": "lecture",
+          "group": null
+        }
+      ]
+    },
+    "SOES_1ST-YEAR-BTECH-CSE-AIML-B1": {
+      "term": "Monsoon 2026",
+      "slots": [
+        {
+          "day": "Monday",
+          "startTime": "09:10",
+          "endTime": "10:50",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "ARC",
+          "room": "B211",
+          "sessionType": "lecture",
+          "group": "Group 1"
+        },
+        {
+          "day": "Monday",
+          "startTime": "12:30",
+          "endTime": "13:20",
+          "subjectCode": "VAC001",
+          "subjectName": "Design Thinking",
+          "faculty": "PS",
+          "room": "B013",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "10:50",
+          "endTime": "12:30",
+          "subjectCode": "CSE1010/CSE1010L",
+          "subjectName": "Problem Solving through Programming/ Problem Solving through Programming/ Problem Solving through Programming",
+          "faculty": "MJK",
+          "room": "B115",
+          "sessionType": "lab",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "13:20",
+          "endTime": "14:10",
+          "subjectCode": "CSE1711",
+          "subjectName": "AI and its real world application",
+          "faculty": "TSS",
+          "room": "B118",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "14:10",
+          "endTime": "15:00",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming",
+          "faculty": "MJK",
+          "room": "B118",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "15:00",
+          "endTime": "15:50",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "SD",
+          "room": "B118",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "09:10",
+          "endTime": "10:00",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "ARC",
+          "room": "B211",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "10:00",
+          "endTime": "10:50",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming",
+          "faculty": "MJK",
+          "room": "B115",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "11:40",
+          "endTime": "12:30",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "SD",
+          "room": "B114",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "13:20",
+          "endTime": "14:10",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "ARC",
+          "room": "B110",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "14:10",
+          "endTime": "15:00",
+          "subjectCode": "COM1531",
+          "subjectName": "Contemporary English",
+          "faculty": "NSH",
+          "room": "B118",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "15:00",
+          "endTime": "15:50",
+          "subjectCode": "CSE1711",
+          "subjectName": "AI and its real world application",
+          "faculty": "TSS",
+          "room": "B118",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "09:10",
+          "endTime": "10:00",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "ARC",
+          "room": "B114",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "10:00",
+          "endTime": "10:50",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "SD",
+          "room": "B118",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "12:30",
+          "endTime": "13:20",
+          "subjectCode": "VAC001",
+          "subjectName": "Design Thinking",
+          "faculty": "PS",
+          "room": "B013",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "14:10",
+          "endTime": "16:30",
+          "subjectCode": "VAC",
+          "subjectName": "VAC",
+          "faculty": null,
+          "room": null,
+          "sessionType": "lab",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "09:10",
+          "endTime": "10:50",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "ARC / JG",
+          "room": "B211",
+          "sessionType": "lecture",
+          "group": "Group 2"
+        },
+        {
+          "day": "Friday",
+          "startTime": "11:40",
+          "endTime": "12:30",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming",
+          "faculty": "MJK",
+          "room": "B118",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "15:00",
+          "endTime": "15:50",
+          "subjectCode": "COM1531",
+          "subjectName": "Contemporary English",
+          "faculty": "NSH",
+          "room": "B118",
+          "sessionType": "lecture",
+          "group": null
+        }
+      ]
+    },
+    "SOES_1ST-YEAR-BTECH-CSE-AIMLB2": {
+      "term": "Monsoon 2026",
+      "slots": [
+        {
+          "day": "Monday",
+          "startTime": "09:10",
+          "endTime": "11:40",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming / Problem Solving through Programming",
+          "faculty": "Ms. Jyoti Kumari",
+          "room": "B115",
+          "sessionType": "lab",
+          "group": null
+        },
+        {
+          "day": "Monday",
+          "startTime": "10:50",
+          "endTime": "11:40",
+          "subjectCode": "VAC001",
+          "subjectName": "Design Thinking",
+          "faculty": null,
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Monday",
+          "startTime": "11:40",
+          "endTime": "12:30",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Dr. Preetna Sharma",
+          "room": "B118",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Monday",
+          "startTime": "12:30",
+          "endTime": "13:20",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "Dr. Ritu Malik",
+          "room": "B118",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Monday",
+          "startTime": "13:20",
+          "endTime": "14:10",
+          "subjectCode": "CSE1711",
+          "subjectName": "AI and its real world application",
+          "faculty": "Mr. Tarun Saish Sampathirao",
+          "room": "B013",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Monday",
+          "startTime": "15:00",
+          "endTime": "15:50",
+          "subjectCode": "COM1531",
+          "subjectName": "Contemporary English",
+          "faculty": "Maggie Ms. Maggie",
+          "room": "B013",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "09:10",
+          "endTime": "10:00",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Prof. (Dr.) Shashikant Gupta",
+          "room": "B118",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "10:00",
+          "endTime": "10:50",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "Dr. Ritu Malik",
+          "room": "B118",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "11:40",
+          "endTime": "12:30",
+          "subjectCode": "VAC001",
+          "subjectName": "Design Thinking",
+          "faculty": "Dr. Preetna Sharma",
+          "room": "B013",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "14:10",
+          "endTime": "15:00",
+          "subjectCode": "CSE1711",
+          "subjectName": "AI and its real world application",
+          "faculty": "Mr. Tarun Saish Sampathirao",
+          "room": "B013",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "09:10",
+          "endTime": "10:00",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Dr. Shradha Agarwal",
+          "room": "B210",
+          "sessionType": "lecture",
+          "group": "Group 2"
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "10:00",
+          "endTime": "10:50",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Dr. Shradha Agarwal",
+          "room": "B210",
+          "sessionType": "lecture",
+          "group": "Group 2"
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "10:50",
+          "endTime": "11:40",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming / Problem Solving through Programming",
+          "faculty": "Ms. Jyoti Kumari",
+          "room": "B114",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "13:20",
+          "endTime": "15:00",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Dr. Shradha Agarwal / Dr. Sunanda Vashisth",
+          "room": "B210",
+          "sessionType": "lecture",
+          "group": "Group 1"
+        },
+        {
+          "day": "Thursday",
+          "startTime": "10:50",
+          "endTime": "11:40",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming / Problem Solving through Programming",
+          "faculty": "Ms. Jyoti Kumari",
+          "room": "B118",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "13:20",
+          "endTime": "15:00",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Dr. Shradha Agarwal / Dr. Sunanda Vashisth",
+          "room": "B210",
+          "sessionType": "lecture",
+          "group": "Group 1"
+        },
+        {
+          "day": "Thursday",
+          "startTime": "15:00",
+          "endTime": "15:50",
+          "subjectCode": "VAC",
+          "subjectName": "VAC",
+          "faculty": null,
+          "room": null,
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "10:00",
+          "endTime": "10:50",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming / Problem Solving through Programming",
+          "faculty": "Ms. Jyoti Kumari",
+          "room": "B114",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "10:50",
+          "endTime": "11:40",
+          "subjectCode": "COM1531",
+          "subjectName": "Contemporary English",
+          "faculty": "Maggie Ms. Maggie",
+          "room": "B013",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "12:30",
+          "endTime": "13:20",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "Dr. Ritu Malik",
+          "room": "B118",
+          "sessionType": "lecture",
+          "group": null
+        }
+      ]
+    },
+    "SOES_1STYEAR-BTECH-CSE-AIMLB3": {
+      "term": "Monsoon 2026",
+      "slots": [
+        {
+          "day": "Monday",
+          "startTime": "09:10",
+          "endTime": "10:00",
+          "subjectCode": "VAC001",
+          "subjectName": "Design Thinking",
+          "faculty": "Dr. Prema Sharma",
+          "room": "B013",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Monday",
+          "startTime": "10:20",
+          "endTime": "10:50",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Dr. Kapil Motla",
+          "room": "B208",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Monday",
+          "startTime": "12:30",
+          "endTime": "14:10",
+          "subjectCode": "CSE1010/CSE1010L",
+          "subjectName": "Problem Solving through Programming/ Problem Solving through Programming Lab",
+          "faculty": "Ms. Jyoti Kumari",
+          "room": "B120",
+          "sessionType": "lab",
+          "group": null
+        },
+        {
+          "day": "Monday",
+          "startTime": "15:00",
+          "endTime": "15:50",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "Dr. Sarita Devi",
+          "room": "B101",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "10:20",
+          "endTime": "10:50",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "Dr. Sarita Devi",
+          "room": "B215",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "12:30",
+          "endTime": "13:20",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming",
+          "faculty": "Ms. Jyoti Kumari",
+          "room": "B209",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "13:20",
+          "endTime": "14:10",
+          "subjectCode": "VAC001",
+          "subjectName": "Design Thinking",
+          "faculty": "Dr. Prema Sharma",
+          "room": "B013",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "11:40",
+          "endTime": "12:30",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Dr. Kapil Motla",
+          "room": "B215",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "13:20",
+          "endTime": "14:10",
+          "subjectCode": "CSE1711",
+          "subjectName": "AI and its real world application",
+          "faculty": "Mr. Tarun Saish Sampathirao",
+          "room": "B215",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "14:10",
+          "endTime": "15:00",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Ms. Jagriti Gaba",
+          "room": "B211",
+          "sessionType": "lecture",
+          "group": "Group 1"
+        },
+        {
+          "day": "Thursday",
+          "startTime": "10:20",
+          "endTime": "10:50",
+          "subjectCode": "COM1531",
+          "subjectName": "Contemporary English",
+          "faculty": "Maggie Ms. Maggie",
+          "room": "B109",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "11:40",
+          "endTime": "12:30",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Dr. Kapil Motla",
+          "room": "B215",
+          "sessionType": "lecture",
+          "group": "Group 2"
+        },
+        {
+          "day": "Thursday",
+          "startTime": "13:20",
+          "endTime": "14:10",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Dr. Kapil Motla",
+          "room": "B215",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "14:10",
+          "endTime": "15:00",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming",
+          "faculty": "Ms. Jyoti Kumari",
+          "room": "B215",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "09:10",
+          "endTime": "10:00",
+          "subjectCode": "COM1531",
+          "subjectName": "Contemporary English",
+          "faculty": "Maggie Ms. Maggie",
+          "room": "B119",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "10:20",
+          "endTime": "10:50",
+          "subjectCode": "CSE1711",
+          "subjectName": "AI and its real world application",
+          "faculty": "Mr. Tarun Saish Sampathirao",
+          "room": "B215",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "13:20",
+          "endTime": "14:10",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "Dr. Sarita Devi",
+          "room": "B215",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "14:10",
+          "endTime": "15:00",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming",
+          "faculty": "Ms. Jyoti Kumari",
+          "room": "B118",
+          "sessionType": "lecture",
+          "group": null
+        }
+      ]
+    },
+    "SOES_1ST-YEAR-BTECH-CSE-AIML-B4": {
+      "term": "Monsoon 2026",
+      "slots": [
+        {
+          "day": "Monday",
+          "startTime": "09:10",
+          "endTime": "10:50",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Dr. Rahul",
+          "room": "B210",
+          "sessionType": "lecture",
+          "group": "Group 2"
+        },
+        {
+          "day": "Monday",
+          "startTime": "11:40",
+          "endTime": "12:30",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Dr. Rahul",
+          "room": "B215",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Monday",
+          "startTime": "14:10",
+          "endTime": "15:00",
+          "subjectCode": "COM1531",
+          "subjectName": "Contemporary English",
+          "faculty": "Ms. Jyoti Kumari",
+          "room": "B013",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Monday",
+          "startTime": "15:00",
+          "endTime": "16:30",
+          "subjectCode": "CSE1711",
+          "subjectName": "AI and its real world application",
+          "faculty": "Mr. Tarun Saish Sampathirao",
+          "room": "B215",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "10:00",
+          "endTime": "11:40",
+          "subjectCode": "VAC001",
+          "subjectName": "Design Thinking",
+          "faculty": "Dr. Prema Sharma",
+          "room": "B013",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "11:40",
+          "endTime": "12:30",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "Dr. Sarita Devi",
+          "room": "B215",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "12:30",
+          "endTime": "13:20",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Dr. Rahul",
+          "room": "B215",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "14:10",
+          "endTime": "16:30",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming/ Problem Solving through Programming/ Problem Solving through Programming",
+          "faculty": "Simmi Madan",
+          "room": "B121",
+          "sessionType": "lab",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "10:00",
+          "endTime": "11:40",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Dr. Rahul",
+          "room": "B215",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "12:30",
+          "endTime": "13:20",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "Dr. Sarita Devi",
+          "room": "B215",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "14:10",
+          "endTime": "16:30",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming/ Problem Solving through Programming/ Problem Solving through Programming",
+          "faculty": "Ms. Jyoti Kumari",
+          "room": "B209",
+          "sessionType": "lab",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "09:10",
+          "endTime": "10:00",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming/ Problem Solving through Programming/ Problem Solving through Programming",
+          "faculty": "Ms. Jyoti Kumari",
+          "room": "B209",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "10:00",
+          "endTime": "11:40",
+          "subjectCode": "VAC001",
+          "subjectName": "Design Thinking",
+          "faculty": "Dr. Prema Sharma",
+          "room": "B013",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "11:40",
+          "endTime": "12:30",
+          "subjectCode": "CSE1711",
+          "subjectName": "AI and its real world application",
+          "faculty": "Mr. Tarun Saish Sampathirao",
+          "room": "B215",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "14:10",
+          "endTime": "16:30",
+          "subjectCode": "VAC",
+          "subjectName": "VAC",
+          "faculty": null,
+          "room": null,
+          "sessionType": "lab",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "09:10",
+          "endTime": "11:40",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Dr. Rahul",
+          "room": "B210",
+          "sessionType": "lab",
+          "group": "Group 1"
+        },
+        {
+          "day": "Friday",
+          "startTime": "11:40",
+          "endTime": "12:30",
+          "subjectCode": "COM1531",
+          "subjectName": "Contemporary English",
+          "faculty": "Neeraj Sahini",
+          "room": "B013",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "13:20",
+          "endTime": "14:10",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming/ Problem Solving through Programming/ Problem Solving through Programming",
+          "faculty": "Ms. Jyoti Kumari",
+          "room": "B209",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "14:10",
+          "endTime": "15:00",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "Dr. Sarita Devi",
+          "room": "B215",
+          "sessionType": "lecture",
+          "group": null
+        }
+      ]
+    },
+    "SOES_1ST-YEAR-BTECH-CSE-AI-DS-B5": {
+      "term": "Monsoon 2026",
+      "slots": [
+        {
+          "day": "Monday",
+          "startTime": "14:10",
+          "endTime": "15:00",
+          "subjectCode": "VAC001",
+          "subjectName": "Design Thinking",
+          "faculty": "SA",
+          "room": "B110",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Monday",
+          "startTime": "15:00",
+          "endTime": "15:50",
+          "subjectCode": "CSE1711",
+          "subjectName": "AI and its real world application",
+          "faculty": "TSS",
+          "room": "B215",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "10:50",
+          "endTime": "11:40",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "NM",
+          "room": "B114",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "13:20",
+          "endTime": "14:10",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "SA",
+          "room": "B215",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "14:10",
+          "endTime": "15:00",
+          "subjectCode": "CSE1010/CSE1010L",
+          "subjectName": "Problem Solving through Programming/ Problem Solving through Programming/ Problem Solving through Programming",
+          "faculty": "SM",
+          "room": "B114",
+          "sessionType": "lab",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "09:10",
+          "endTime": "10:00",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "SA",
+          "room": "B215",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "10:00",
+          "endTime": "10:50",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "NM",
+          "room": "B114",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "10:50",
+          "endTime": "11:40",
+          "subjectCode": "COM1531",
+          "subjectName": "Contemporary English",
+          "faculty": "AP",
+          "room": "B208",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "14:10",
+          "endTime": "15:00",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming",
+          "faculty": "SM",
+          "room": "B114",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "15:00",
+          "endTime": "15:50",
+          "subjectCode": "VAC001",
+          "subjectName": "Design Thinking",
+          "faculty": "SA",
+          "room": "B110",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "09:10",
+          "endTime": "10:00",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming",
+          "faculty": "MJK",
+          "room": "B209",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "10:50",
+          "endTime": "11:40",
+          "subjectCode": "CSE1711",
+          "subjectName": "AI and its real world application",
+          "faculty": "TSS",
+          "room": "B215",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "12:30",
+          "endTime": "13:20",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "NM",
+          "room": "B114",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "13:20",
+          "endTime": "14:10",
+          "subjectCode": "CSE1711",
+          "subjectName": "AI and its real world application",
+          "faculty": "NFS-CSE",
+          "room": "B114",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "14:10",
+          "endTime": "15:00",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "SA",
+          "room": "B118",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "15:00",
+          "endTime": "15:50",
+          "subjectCode": "VAC",
+          "subjectName": "VAC",
+          "faculty": null,
+          "room": null,
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "10:00",
+          "endTime": "10:50",
+          "subjectCode": "COM1531",
+          "subjectName": "Contemporary English",
+          "faculty": "AP",
+          "room": "B208",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "10:50",
+          "endTime": "11:40",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "NM",
+          "room": "B114",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "13:20",
+          "endTime": "14:10",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming",
+          "faculty": "MJK",
+          "room": "B209",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "14:10",
+          "endTime": "15:00",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "SA",
+          "room": "B211",
+          "sessionType": "lecture",
+          "group": "Group 1"
+        }
+      ]
+    },
+    "SOES_1ST-YEAR-BTECH-CSE-C-CYBER-SECURITY": {
+      "term": "Monsoon 2026",
+      "slots": [
+        {
+          "day": "Monday",
+          "startTime": "09:10",
+          "endTime": "10:00",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "Dr. Sarita Devi",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Monday",
+          "startTime": "10:00",
+          "endTime": "10:50",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Dr. Sunanda Vashisth",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Monday",
+          "startTime": "10:50",
+          "endTime": "12:30",
+          "subjectCode": "PHY1009L",
+          "subjectName": "Elements of Modern Physics Lab",
+          "faculty": "Dr. Sunanda Vashisth",
+          "room": "B211",
+          "sessionType": "lab",
+          "group": "Group 1"
+        },
+        {
+          "day": "Monday",
+          "startTime": "13:20",
+          "endTime": "14:10",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming",
+          "faculty": "Ms. Preeti Gupta",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Monday",
+          "startTime": "14:10",
+          "endTime": "15:50",
+          "subjectCode": "MEC1509",
+          "subjectName": "Engineering Graphics",
+          "faculty": "Dr. Dipesh Popli",
+          "room": "B110",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "09:10",
+          "endTime": "10:00",
+          "subjectCode": "CSE1010/CSE1010P",
+          "subjectName": "Problem Solving through Programming / Problem Solving",
+          "faculty": "Ms. Preeti Gupta",
+          "room": "B102",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "10:00",
+          "endTime": "10:50",
+          "subjectCode": "CSE1010/CSE1010L",
+          "subjectName": "Problem Solving through Programming / Problem Solving",
+          "faculty": "Ms. Preeti Gupta",
+          "room": "B102",
+          "sessionType": "lab",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "10:50",
+          "endTime": "12:30",
+          "subjectCode": "PHY1009L",
+          "subjectName": "Elements of Modern Physics Lab",
+          "faculty": "Dr. Sunanda Vashisth",
+          "room": "B211",
+          "sessionType": "lab",
+          "group": "Group 2"
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "13:20",
+          "endTime": "14:10",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming",
+          "faculty": "Ms. Preeti Gupta",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "09:10",
+          "endTime": "10:00",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming",
+          "faculty": "Ms. Preeti Gupta",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "10:00",
+          "endTime": "10:50",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "Dr. Sarita Devi",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "10:50",
+          "endTime": "11:40",
+          "subjectCode": "COM1531",
+          "subjectName": "Contemporary English",
+          "faculty": "Dr. Aadya Prasad",
+          "room": "B116",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "12:30",
+          "endTime": "13:20",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Dr. Sunanda Vashisth",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "14:10",
+          "endTime": "15:50",
+          "subjectCode": "VAC001",
+          "subjectName": "Design Thinking",
+          "faculty": "Dr. Prena Sharma",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "10:50",
+          "endTime": "11:40",
+          "subjectCode": "VAC001",
+          "subjectName": "Design Thinking",
+          "faculty": "Dr. Prena Sharma",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "13:20",
+          "endTime": "14:10",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming",
+          "faculty": "Ms. Preeti Gupta",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "14:10",
+          "endTime": "15:50",
+          "subjectCode": "VAC",
+          "subjectName": "VAC",
+          "faculty": null,
+          "room": null,
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "09:10",
+          "endTime": "10:00",
+          "subjectCode": "COM1531",
+          "subjectName": "Contemporary English",
+          "faculty": "Dr. Aadya Prasad",
+          "room": "B116",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "10:00",
+          "endTime": "10:50",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "Dr. Sarita Devi",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "13:20",
+          "endTime": "15:50",
+          "subjectCode": "MEC1509",
+          "subjectName": "Engineering Graphics",
+          "faculty": "Dr. Dipesh Popli",
+          "room": "C416",
+          "sessionType": "lab",
+          "group": null
+        }
+      ]
+    },
+    "SOES_IST-YEAR-BTECH-CSE-D-QUANTUM-COMPUTING": {
+      "term": "Monsoon 2026",
+      "slots": [
+        {
+          "day": "Monday",
+          "startTime": "09:10",
+          "endTime": "10:00",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "Dr. Sarita Devi",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Monday",
+          "startTime": "10:20",
+          "endTime": "10:50",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Dr. Sunanda Vashisth",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Monday",
+          "startTime": "13:20",
+          "endTime": "14:10",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming",
+          "faculty": "Ms. Preeti Gupta",
+          "room": "B102",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Monday",
+          "startTime": "14:10",
+          "endTime": "15:00",
+          "subjectCode": "MEC1509",
+          "subjectName": "Engineering Graphics",
+          "faculty": "Dr. Dipesh Popli",
+          "room": "B110",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "10:50",
+          "endTime": "12:30",
+          "subjectCode": "CSE1010/CSE1010L",
+          "subjectName": "Problem Solving through Programming/ Problem Solving",
+          "faculty": "Ms. Preeti Gupta",
+          "room": "B120",
+          "sessionType": "lab",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "12:30",
+          "endTime": "13:20",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Dr. Sunanda Vashisth",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "14:10",
+          "endTime": "15:00",
+          "subjectCode": "PHY1009L",
+          "subjectName": "Elements of Modern Physics Lab",
+          "faculty": "Dr. Kapil Motla",
+          "room": "B211",
+          "sessionType": "lab",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "09:10",
+          "endTime": "10:00",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming",
+          "faculty": "Ms. Preeti Gupta",
+          "room": "B102",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "10:20",
+          "endTime": "10:50",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "Dr. Sarita Devi",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "10:50",
+          "endTime": "11:40",
+          "subjectCode": "COM1531",
+          "subjectName": "Contemporary English",
+          "faculty": "Dr. Aadya Prasad",
+          "room": "B116",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "13:20",
+          "endTime": "14:10",
+          "subjectCode": "PHY1009",
+          "subjectName": "Elements of Modern Physics",
+          "faculty": "Dr. Sunanda Vashisth",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "14:10",
+          "endTime": "15:00",
+          "subjectCode": "VAC001",
+          "subjectName": "Design Thinking",
+          "faculty": "Dr. Prema Sharma",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "10:50",
+          "endTime": "11:40",
+          "subjectCode": "VAC001",
+          "subjectName": "Design Thinking",
+          "faculty": "Dr. Prema Sharma",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "13:20",
+          "endTime": "14:10",
+          "subjectCode": "CSE1010",
+          "subjectName": "Problem Solving through Programming",
+          "faculty": "Ms. Preeti Gupta",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Thursday",
+          "startTime": "14:10",
+          "endTime": "16:30",
+          "subjectCode": "VAC",
+          "subjectName": "VAC",
+          "faculty": null,
+          "room": null,
+          "sessionType": "lab",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "09:10",
+          "endTime": "10:00",
+          "subjectCode": "COM1531",
+          "subjectName": "Contemporary English",
+          "faculty": "Dr. Aadya Prasad",
+          "room": "B116",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "10:20",
+          "endTime": "10:50",
+          "subjectCode": "MAT1119",
+          "subjectName": "Matrix Methods and Linear Algebra",
+          "faculty": "Dr. Sarita Devi",
+          "room": "B007",
+          "sessionType": "lecture",
+          "group": null
+        },
+        {
+          "day": "Friday",
+          "startTime": "13:20",
+          "endTime": "15:00",
+          "subjectCode": "MEC1509",
+          "subjectName": "Engineering Graphics",
+          "faculty": "Dr. Dipesh Popli",
+          "room": "C416",
+          "sessionType": "lecture",
+          "group": null
+        }
+      ]
+    }
+  }
+}
